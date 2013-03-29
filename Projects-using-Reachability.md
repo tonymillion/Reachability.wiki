@@ -3,3 +3,4 @@
 Feel free to add your project here!
 
 * Mist - A beautiful weather app for iOS (http://trymist.com)
+* Pushpin - A fully-functional Pinboard app for your iPhone (http://getpushpin.com)
