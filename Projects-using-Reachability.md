@@ -7,3 +7,4 @@ Feel free to add your project here!
 * InnerLife - An application used in mental health research
 * UETS- A reference and observation tool for all educators (http://tinyurl.com/lpltbzj)
 * What's My IP? - A network tool for iOS (http://bit.ly/18t3iD0)
+* FancyMe - (yet another) Photo sharing app for iOS
