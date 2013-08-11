@@ -9,3 +9,4 @@ Feel free to add your project here!
 * What's My IP? - A network tool for iOS (http://bit.ly/18t3iD0)
 * FancyMe - (yet another) Photo sharing app for iOS
 * my opinion - Rate products, services and places to improve their quality! (http://tinyurl.com/mzo259o)
+* "I'm on campus and ..." - A micro-broadcast Location-Based Service (mb-LBS) that intends to increase the interaction between users specifically located within a given geographical area - for example, a University Campus. (http://tinyurl.com/kdvj5zu)
