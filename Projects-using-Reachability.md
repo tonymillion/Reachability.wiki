@@ -12,3 +12,4 @@ Feel free to add your project here!
 * "I'm on campus and ..." - A micro-broadcast Location-Based Service (mb-LBS) that intends to increase the interaction between users specifically located within a given geographical area - for example, a University Campus. (http://tinyurl.com/kdvj5zu)
 * Songdrop - Free Streaming Music (http://bit.ly/1cRKYED)
 * POP - Top Twitter Links on your Status Bar (http://gopop.it)
+* PizzApp - Brazilian app for pizza delivery (https://itunes.apple.com/br/app/id552601499?mt=8)
