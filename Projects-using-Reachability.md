@@ -15,3 +15,4 @@ Feel free to add your project here!
 * POP - Top Twitter Links on your Status Bar (http://gopop.it)
 * PizzApp - Brazilian app for pizza delivery (https://itunes.apple.com/br/app/id552601499?mt=8)
 * Varkala - The simple, beautiful way to keep track of restaurants, bars & cafes (http://varka.la)
+* Qminder - Easiest waiting line management (http://www.qminderapp.com/)
