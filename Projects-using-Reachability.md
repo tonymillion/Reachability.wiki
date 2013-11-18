@@ -2,6 +2,7 @@
 
 Feel free to add your project here!
 
+* Pandemic: The Board Game (iPad app of the popular boardgame Pandemic)
 * DIYLandlord - DIYLandLord app helps landlords to keep track of their properties, tenants and rental business on mobile devices (No more Excel).(http://nugenstudio.com)
 * Password Sync 2 - Simple, yet powerful, password manager made for iOS 7 [http://www.passwordsync-app.com](http://www.passwordsync-app.com)
 * Mist - A beautiful weather app for iOS (http://trymist.com)
