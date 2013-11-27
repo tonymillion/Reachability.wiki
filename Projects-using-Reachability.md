@@ -18,3 +18,4 @@ Feel free to add your project here!
 * PizzApp - Brazilian app for pizza delivery (https://itunes.apple.com/br/app/id552601499?mt=8)
 * Varkala - The simple, beautiful way to keep track of restaurants, bars & cafes (http://varka.la)
 * Qminder - Easiest waiting line management (http://www.qminderapp.com/)
+* ChatBotsMessager - With Emotional Artificial Intelligence Chat Bots Chatting (https://github.com/yangboz/ChatBotsMessager)
