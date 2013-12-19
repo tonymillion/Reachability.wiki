@@ -21,3 +21,4 @@ Feel free to add your project here!
 * ChatBotsMessager - With Emotional Artificial Intelligence Chat Bots Chatting (https://github.com/yangboz/ChatBotsMessager)
 * Ultimate POIROT and MISS MARPLE Guides (http://poirot.tv - http://marple.tv)
 * Sherlock Holmes for iOS, Bond Tracker, Episode Guides for Monk, Columbo and Frasier (http://pinkstonepictures.com)
+* JKL; - Secure, Trusted, Anonymous and Reliable p2p networking (https://github.com/JKLsemi/JKLsemi)
