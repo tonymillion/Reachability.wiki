@@ -19,3 +19,5 @@ Feel free to add your project here!
 * Varkala - The simple, beautiful way to keep track of restaurants, bars & cafes (http://varka.la)
 * Qminder - Easiest waiting line management (http://www.qminderapp.com/)
 * ChatBotsMessager - With Emotional Artificial Intelligence Chat Bots Chatting (https://github.com/yangboz/ChatBotsMessager)
+* Ultimate POIROT and MISS MARPLE Guides (http://poirot.tv - http://marple.tv)
+* Sherlock Holmes for iOS, Bond Tracker, Episode Guides for Monk, Columbo and Frasier (http://pinkstonepictures.com)
