@@ -6,6 +6,7 @@ Feel free to add your project here!
 * DIYLandlord - DIYLandLord app helps landlords to keep track of their properties, tenants and rental business on mobile devices (No more Excel).(http://nugenstudio.com)
 * Password Sync 2 - Simple, yet powerful, password manager made for iOS 7 [http://www.passwordsync-app.com](http://www.passwordsync-app.com)
 * Mist - A beautiful weather app for iOS (http://trymist.com)
+* Humid - Weather Forecast Made Simpler (https://itunes.apple.com/us/app/humid-weather-forecast-made/id792737031?ls=1&mt=8)
 * Pushpin - A fully-functional Pinboard app for your iPhone (http://getpushpin.com)
 * InnerLife - An application used in mental health research
 * UETS- A reference and observation tool for all educators (http://tinyurl.com/lpltbzj)
