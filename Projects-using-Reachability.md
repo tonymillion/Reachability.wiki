@@ -24,3 +24,4 @@ Feel free to add your project here!
 * Sherlock Holmes for iOS, Bond Tracker, Episode Guides for Monk, Columbo and Frasier (http://pinkstonepictures.com)
 * JKL; - Secure, Trusted, Anonymous and Reliable p2p networking (https://github.com/JKLsemi/JKLsemi)
 * Pocket Linesman - The premier digital referee wallet for soccer/football (http://pocketlinesman.com)
+* Shoots & Leaves - The camera that turns photos into links (https://smartgoat.com/shoots-and-leaves/)
