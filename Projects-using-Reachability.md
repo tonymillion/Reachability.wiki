@@ -27,3 +27,4 @@ Feel free to add your project here!
 * JKL; - Secure, Trusted, Anonymous and Reliable p2p networking (https://github.com/JKLsemi/JKLsemi)
 * Pocket Linesman - The premier digital referee wallet for soccer/football (http://pocketlinesman.com)
 * Shoots & Leaves - The camera that turns photos into links (https://smartgoat.com/shoots-and-leaves/)
+* Recommenu - A great meal, every time. Order meals recommended from trusted sources ( www.recommenuapp.com ) 
