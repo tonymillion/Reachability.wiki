@@ -30,3 +30,4 @@ Feel free to add your project here!
 * Recommenu - A great meal, every time. Order meals recommended from trusted sources ( www.recommenuapp.com ) 
 * Markafoni - iOS App of Turkey's most popular private shopping website (https://itunes.apple.com/us/app/markafoni/id301344410?mt=8)
 * Kids? Panic! - instant entertainment for your kids! (http://kidspanic.com)
+* PressPad - We do mobile apps for digital magazines (http://presspadapp.com)
