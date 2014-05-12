@@ -2,7 +2,7 @@
 
 Feel free to add your project here!
 
-* [Choosy](https://github.com/substantial/choosy) - lets users pick an app (and set one as default) for external actions in your app (3rd- and 1-st party)
+* [Choosy](https://github.com/substantial/choosy) - give users the freedom to pick their favorite app when you send them to Twitter, email, browser, etc.
 * WineFan - Rate your favorite wines and share your ratings with friends (for iPhone; https://itunes.apple.com/app/winefan/id590257946)
 * WineFan Pro (for iPhone and iPad; https://itunes.apple.com/app/winefan-pro/id649481673)
 * Pandemic: The Board Game (iPad app of the popular boardgame Pandemic)
