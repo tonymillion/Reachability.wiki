@@ -33,3 +33,4 @@ Feel free to add your project here!
 * Kids? Panic! - instant entertainment for your kids! (http://kidspanic.com)
 * PressPad - We do mobile apps for digital magazines (http://presspadapp.com)
 * VoiceMap - Cities are made of stories. Hear them. (http://voicemap.me)
+* Freckle Time Tracking – for our Mac menubar app, written on RubyMotion (http://letsfreckle.com)
