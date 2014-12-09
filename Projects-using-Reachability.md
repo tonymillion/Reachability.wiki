@@ -40,4 +40,4 @@ Feel free to add your project here!
 * VoiceMap - Cities are made of stories. Hear them. (http://voicemap.me)
 * Freckle Time Tracking – for our Mac menubar app, written on RubyMotion (http://letsfreckle.com)
 * [YU YUPPIU](https://itunes.apple.com/app/yu-yuppiu-kostenlose-chat/id807123201?mt=8) - A social dating app for iPhone.
-* [Dukan and Me] (https://itunes.apple.com/fr/app/dukan-and-me/id543179834?l=en&mt=8) The coolest app to follow your diet on iPhone and iPad
+* [Dukan and Me] (https://itunes.apple.com/fr/app/dukan-and-me/id543179834?l=en&mt=8) The coolest application for following your diet! Available for free on iPhone and iPad.
