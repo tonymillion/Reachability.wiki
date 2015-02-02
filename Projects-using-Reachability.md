@@ -44,3 +44,4 @@ Feel free to add your project here!
 * [YU YUPPIU](https://itunes.apple.com/app/yu-yuppiu-kostenlose-chat/id807123201?mt=8) - A social dating app for iPhone.
 * [Dukan and Me] (https://itunes.apple.com/fr/app/dukan-and-me/id543179834?l=en&mt=8) The coolest application for following your diet! Available for free on iPhone and iPad.
 * [Tappointment] (https://itunes.apple.com/us/app/tappointment-24-7-receptionist/id903378184?l=hu&ls=1&mt=8) The 24/7 receptionist for everyone (https://www.tappointment.com)
+* [Youniverse] (https://itunes.apple.com/app/id886683233) Youniverse is an app that helps you to get answers to the big questions in life.
