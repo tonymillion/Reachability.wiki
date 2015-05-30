@@ -50,3 +50,6 @@ Feel free to add your project here!
 * [Where To?] (http://futuretap.com/whereto) - Find the best places around you – wherever you are
 * [OnTrend] - Lifestyle app for video chat with WorldClass stylists to get style tips
 * [Autochrome](https://itunes.apple.com/us/app/autochrome-beautiful-filters/id971949949?mt=8) Filters for iPhone inspired by Autochrome Lumière.
+* [How Long Can You Tap It?](http://www.rolyrollsenterprises.com/howlongcanyou/tapit/) How long can you tap a button on your iPhone?
+* [How Long Can You Turn It?](http://www.rolyrollsenterprises.com/howlongcanyou/turnit/) How long can you turn your iPhone?
+* [How Long Can You Twist It?](http://www.rolyrollsenterprises.com/howlongcanyou/twistit/) How long can you twist your iPhone?
