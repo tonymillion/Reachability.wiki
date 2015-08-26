@@ -2,7 +2,7 @@
 
 Feel free to add your project here!
 
-* [Hightrack](https://itunes.apple.com/es/app/hightrack/id634551175?mt=8) for iOS
+* [Hightrack](https://itunes.apple.com/es/app/hightrack/id634551175?mt=8) Human centered productivity for iOS
 * [Saloote](http://saloote.com) for iOS
 * [Big Mac Index] (https://itunes.apple.com/us/app/big-mac-index-app/id908062605?mt=8) for iOS
 * [Searchr] (https://itunes.apple.com/us/app/searchr/id876331631?mt=8) for iOS
