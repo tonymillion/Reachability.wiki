@@ -58,3 +58,4 @@ Feel free to add your project here!
 * [Verdadeiro Ou Falso](https://itunes.apple.com/us/app/verdadeiro-ou-falso-testa/id813716757?ls=1&mt=8) A true or false game
 * [Yablyk.com](http://http://yablyk.com/) News portal about technology and Apple in particular
 * [Elbilslandet Gotland](https://geo.itunes.apple.com/se/app/elbilslandet-gotland/id896612550?mt=8) Local project for electric car chargers.
+* [ComicLand](https://itunes.apple.com/us/app/comicland/id1002595108?mt=8) Keep track of your comic book collection on your iPhone.
