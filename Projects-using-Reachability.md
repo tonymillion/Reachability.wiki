@@ -59,5 +59,5 @@ Feel free to add your project here!
 * [Yablyk.com](http://http://yablyk.com/) News portal about technology and Apple in particular
 * [Elbilslandet Gotland](https://geo.itunes.apple.com/se/app/elbilslandet-gotland/id896612550?mt=8) Local project for electric car chargers.
 * [ComicLand](https://itunes.apple.com/us/app/comicland/id1002595108?mt=8) Keep track of your comic book collection on your iPhone.
-* [Cordova Background Geolocation](http://shop.transistorsoft.com/pages/cordova-background-geolocation-premium)
-* [React Native Background Geolocation](http://shop.transistorsoft.com/pages/react-native-background-geolocation)
+* [Cordova Background Geolocation](http://shop.transistorsoft.com/pages/cordova-background-geolocation-premium) Sophisticated, long-term location-tracking plugin for you app.
+* [React Native Background Geolocation](http://shop.transistorsoft.com/pages/react-native-background-geolocation) Sophisticated, long-term location-tracking plugin for you app.
