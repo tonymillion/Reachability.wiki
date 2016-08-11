@@ -62,3 +62,4 @@ Feel free to add your project here!
 * [ComicLand](https://itunes.apple.com/us/app/comicland/id1002595108?mt=8) Keep track of your comic book collection on your iPhone.
 * [Cordova Background Geolocation](http://shop.transistorsoft.com/pages/cordova-background-geolocation-premium) Sophisticated, long-term location-tracking plugin for you app.
 * [React Native Background Geolocation](http://shop.transistorsoft.com/pages/react-native-background-geolocation) Sophisticated, long-term location-tracking plugin for you app.
+* [Sacro Cuore App](https://itunes.apple.com/it/app/istituto-sacro-cuore-trento/id1102044399?l=en&mt=8) Official app of Istituto Sacro Cuore School in Trento, Italy.
