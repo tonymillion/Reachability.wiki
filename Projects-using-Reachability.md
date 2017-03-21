@@ -63,3 +63,4 @@ Feel free to add your project here!
 * [Cordova Background Geolocation](http://shop.transistorsoft.com/pages/cordova-background-geolocation-premium) Sophisticated, long-term location-tracking plugin for you app.
 * [React Native Background Geolocation](http://shop.transistorsoft.com/pages/react-native-background-geolocation) Sophisticated, long-term location-tracking plugin for you app.
 * [Sacro Cuore App](https://itunes.apple.com/it/app/istituto-sacro-cuore-trento/id1102044399?l=en&mt=8) Official app of Istituto Sacro Cuore School in Trento, Italy - iOS.
+* [Zag](https://zagapp.com.br) A platform that makes corporate expenses management fast, convenient and hassle-free.
