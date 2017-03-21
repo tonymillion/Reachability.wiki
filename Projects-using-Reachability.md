@@ -6,8 +6,8 @@ Feel free to add your project here!
 * [LoveWed](http://lovewed.com/) - Like photos. Get matched to vendors for iOS
 * [Hightrack](https://itunes.apple.com/es/app/hightrack/id634551175?mt=8) - Human centered productivity for iOS
 * [Saloote](http://saloote.com) for iOS
-* [Big Mac Index] (https://itunes.apple.com/us/app/big-mac-index-app/id908062605?mt=8) for iOS
-* [Searchr] (https://itunes.apple.com/us/app/searchr/id876331631?mt=8) for iOS
+* [Big Mac Index](https://itunes.apple.com/us/app/big-mac-index-app/id908062605?mt=8) for iOS
+* [Searchr](https://itunes.apple.com/us/app/searchr/id876331631?mt=8) for iOS
 * [BronyTunes](https://itunes.apple.com/us/app/bronytunes/id672120864?mt=8) for iOS
 * [gip.is](http://gip.is) for iOS
 * [WeathrClip](http://weathrclip.com) for the Mac and iPhone
@@ -45,12 +45,12 @@ Feel free to add your project here!
 * VoiceMap - Cities are made of stories. Hear them. (http://voicemap.me)
 * Freckle Time Tracking – for our Mac menubar app, written on RubyMotion (http://letsfreckle.com)
 * [YU YUPPIU](https://itunes.apple.com/app/yu-yuppiu-kostenlose-chat/id807123201?mt=8) - A social dating app for iPhone.
-* [Dukan and Me] (https://itunes.apple.com/fr/app/dukan-and-me/id543179834?l=en&mt=8) The coolest application for following your diet! Available for free on iPhone and iPad.
-* [Tappointment] (https://itunes.apple.com/us/app/tappointment-24-7-receptionist/id903378184?l=hu&ls=1&mt=8) The 24/7 receptionist for everyone (https://www.tappointment.com)
-* [Youniverse] (https://itunes.apple.com/app/id886683233) Youniverse is an app that helps you to get answers to the big questions in life.
-* [TVLog] (https://itunes.apple.com/us/app/tvlog-track-tv-shows-you-watch/id977008241) A helpful app to track which episodes of your favorite TV shows you've seen and to keep track of when they are coming back.
-* [Slack] (https://itunes.apple.com/fr/app/slack/id803453959?mt=12)  A team communication tool
-* [Where To?] (http://futuretap.com/whereto) - Find the best places around you – wherever you are
+* [Dukan and Me](https://itunes.apple.com/fr/app/dukan-and-me/id543179834?l=en&mt=8) The coolest application for following your diet! Available for free on iPhone and iPad.
+* [Tappointment](https://itunes.apple.com/us/app/tappointment-24-7-receptionist/id903378184?l=hu&ls=1&mt=8) The 24/7 receptionist for everyone (https://www.tappointment.com)
+* [Youniverse](https://itunes.apple.com/app/id886683233) Youniverse is an app that helps you to get answers to the big questions in life.
+* [TVLog](https://itunes.apple.com/us/app/tvlog-track-tv-shows-you-watch/id977008241) A helpful app to track which episodes of your favorite TV shows you've seen and to keep track of when they are coming back.
+* [Slack](https://itunes.apple.com/fr/app/slack/id803453959?mt=12)  A team communication tool
+* [Where To?](http://futuretap.com/whereto) - Find the best places around you – wherever you are
 * [OnTrend] - Lifestyle app for video chat with WorldClass stylists to get style tips
 * [Autochrome](https://itunes.apple.com/us/app/autochrome-beautiful-filters/id971949949?mt=8) Filters for iPhone inspired by Autochrome Lumière.
 * [How Long Can You Tap It?](http://www.rolyrollsenterprises.com/howlongcanyou/tapit/) How long can you tap a button on your iPhone?
