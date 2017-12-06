@@ -64,3 +64,4 @@ Feel free to add your project here!
 * [React Native Background Geolocation](http://shop.transistorsoft.com/pages/react-native-background-geolocation) Sophisticated, long-term location-tracking plugin for you app.
 * [Sacro Cuore App](https://itunes.apple.com/it/app/istituto-sacro-cuore-trento/id1102044399?l=en&mt=8) Official app of Istituto Sacro Cuore School in Trento, Italy - iOS.
 * [Zag](https://zagapp.com.br) A platform that makes corporate expenses management fast, convenient and hassle-free.
+* SpdrVision for [macOS](https://itunes.apple.com/it/app/spdrvision/id1197537962?mt=12) and [iOS](https://itunes.apple.com/it/app/spdrvision-tv-e-video-streaming/id1260166539?mt=8) - A simple way to watch Italian television on macOS and iOS
