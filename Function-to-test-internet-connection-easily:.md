@@ -1,8 +1,6 @@
 I created easy function to test internet connection.
 Add it in AppUtility class.
 
-`
-
     static dispatch_queue_t networkQueue;
 
     +(void)isNetworkAvailableWithBlock:(void (^)(BOOL wasSuccessful))completion{
@@ -29,6 +27,15 @@ Add it in AppUtility class.
             [reach startNotifier];
         });
     }
-`
 
-Happy Programming!!! :+1: 
+Happy Programming!!! :+1:
+
+---
+
+Another, simpler, method to test internet connection:
+
+```
++ (BOOL)hasInternetConnection {
+    return [[Reachability reachabilityForInternetConnection] currentReachabilityStatus] != NotReachable;
+}
+```
