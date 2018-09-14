@@ -65,3 +65,4 @@ Feel free to add your project here!
 * [Sacro Cuore App](https://itunes.apple.com/it/app/istituto-sacro-cuore-trento/id1102044399?l=en&mt=8) Official app of Istituto Sacro Cuore School in Trento, Italy - iOS.
 * [Zag](https://zagapp.com.br) A platform that makes corporate expenses management fast, convenient and hassle-free.
 * SpdrVision for [macOS](https://itunes.apple.com/it/app/spdrvision/id1197537962?mt=12) and [iOS](https://itunes.apple.com/it/app/spdrvision-tv-e-video-streaming/id1260166539?mt=8) - A simple way to watch Italian television on macOS and iOS
+* [Social Dummy](https://itunes.apple.com/gb/app/social-dummy/id610088272?mt=8) - Create fake social posts
