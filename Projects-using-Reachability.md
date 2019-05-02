@@ -66,3 +66,4 @@ Feel free to add your project here!
 * [Zag](https://zagapp.com.br) A platform that makes corporate expenses management fast, convenient and hassle-free.
 * SpdrVision for [macOS](https://itunes.apple.com/it/app/spdrvision/id1197537962?mt=12) and [iOS](https://itunes.apple.com/it/app/spdrvision-tv-e-video-streaming/id1260166539?mt=8) - A simple way to watch Italian television on macOS and iOS
 * [Social Dummy](https://itunes.apple.com/gb/app/social-dummy/id610088272?mt=8) - Create fake social posts
+* [FrogRadio](https://frogradio.net) - Internet Radio Stations
